@@ -3,6 +3,7 @@ import { useParams, useLoaderData, Link, useNavigate } from "react-router-dom";
 import Spinner from "../components/Spinner";
 import { FaArrowLeft, FaMapMarker } from "react-icons/fa";
 import { toast } from "react-toastify";
+import API_URL from "../api";
 
 const JobPage = ({ deleteJob }) => {
   // const [job, setJob] = useState(null);
@@ -131,7 +132,7 @@ const JobPage = ({ deleteJob }) => {
 };
 
 const jobLoader = async ({ params }) => {
-  const res = await fetch(`/api/jobs/${params.id}`);
+  const res = await fetch(`${API_URL}/jobs/${params.id}`);
   const data = await res.json();
   return data;
 };
