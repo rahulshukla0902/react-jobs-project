@@ -8,7 +8,8 @@
     "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "server": "json-server --watch src/jobs.json --port 8000"
+    "server": "json-server --watch src/jobs.json --port 8000",
+    "start": "json-server src/jobs.json --host 0.0.0.0 --port $PORT"
   },
   "dependencies": {
     "react": "^19.3.1",
@@ -17,7 +18,8 @@
     "react-router": "^8.5.3",
     "react-router-dom": "^7.18.7",
     "react-spinners": "^0.17.1",
-    "react-toastify": "^11.2.0"
+    "react-toastify": "^11.2.0",
+    "json-server": "^1.0.0-beta.15"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
